@@ -1,0 +1,47 @@
+{
+  "__README_ИНСТРУКЦИЯ__": {
+    "1_СИНХРОНИЗАЦИЯ": "После сохранения (Commit) ОБЯЗАТЕЛЬНО нажми: https://adicto-bot.round-firefly-1c87.workers.dev/?token=a9ea&sync_github=1",
+    "2_ВАЛИДАЦИЯ": "Если бот перестал отвечать, проверь JSON на ошибки здесь: https://jsonlint.com/",
+    "3_ПРАВИЛА_КОМ": "Между акциями {...} ОБЯЗАТЕЛЬНО должна быть запятая. После последней акции перед ] запятая НЕ ставится.",
+    "ПОЛЯ_АКЦИЙ": {
+      "id": "Уникальный код (напр. sale_v1). Смени его, если хочешь показать акцию снова тем же людям.",
+      "start/end": "ГГГГ-ММ-ДД. Период работы акции.",
+      "audience": "all (все), new (только новички), registered (только база Factusol).",
+      "onlyLocal": "true (только Испания +34), false (все).",
+      "maxOffers": "Сколько раз показать акцию одному человеку (1 или 999).",
+      "keywords": "Массив слов-триггеров.",
+      "url": "Ссылка на сайт или пустые лапки ''."
+    }
+  },
+  "global_rules": [
+    "Si el cliente pregunta por reparaciones de carbono, menciona que tardamos 10 días por el secado de resinas.",
+    "Recuerda siempre decir que somos Dog-Friendly.",
+    "Si preguntan por Vasile, di que hoy está motivado con sus 5W/kg."
+  ],
+  "promos": [
+    {
+      "id": "Test_Ride_Orbea_ GRAVEL_2026",
+      "title": "Prueba de bicis Terra, Terra Race, Orbea Denna",
+      "start": "2026-04-24",
+      "end": "2026-04-26",
+      "description": "Los días 24 y 25 de abril, Orbea y Adicto Bike te invitamos a un test exclusivo en Zarautz donde podrás exprimir la Terra, la Terra Race y la e-gravel Denna..",
+      "url": "https://www.grouprides.cc/collection/demo-test-gravel-orbeaandadicto-bike-2026-03-27",
+      "audience": "all",
+      "onlyLocal": true,
+      "maxOffers": 1,
+      "keywords": ["bicis", "gravel", "Orbea", "Terra", "Terra_Race", "TEST", "TESTRIDE", "Probar_Bici", "DEMO"]
+    },
+    {
+      "id": "",
+      "title": "",
+      "start": "2026-01-01",
+      "end": "2025-12-31",
+      "description": "ОПИС",
+      "url": "",
+      "audience": "all",
+      "onlyLocal": false,
+      "maxOffers": 1,
+      "keywords": ["слово1", "слово2"]
+    }
+  ]
+}
